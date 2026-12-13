@@ -1,6 +1,6 @@
 cask "silknest" do
-  version "1.3.2"
-  sha256 "d19af0b73f766768014f273baf4f8d75a466e9f8524385f1c277669ebe2ff4d6"
+  version "1.4.0"
+  sha256 "dd0eed6952fb7d8388d644089dd2eb28c3a028a230af5be177fff7b60da6c677"
 
   url "https://github.com/shxwat/silknest/releases/download/v#{version}/SilkNest-#{version}.dmg"
   name "SilkNest"
