@@ -4,7 +4,7 @@ cask "silknest" do
 
   url "https://github.com/shxwat/silknest/releases/download/v#{version}/SilkNest-#{version}.dmg"
   name "SilkNest"
-  desc "Clipboard manager with a spider that keeps everything local"
+  desc "Covers private details in screenshots and PDFs before you share them"
   homepage "https://silknest.app/"
 
   livecheck do
